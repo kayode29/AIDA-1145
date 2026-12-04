@@ -1,0 +1,35 @@
+{
+  "batch_id": "BOUNDARY-TEST",
+  "manifest": "/mnt/data/lab10_regional_service_value_pack/tests/boundary/manifest.json",
+  "events": "/mnt/data/lab10_regional_service_value_pack/tests/boundary/events_boundary.csv",
+  "rates": "/mnt/data/lab10_regional_service_value_pack/tests/boundary/rates_boundary.csv",
+  "cutoff_utc": "2026-12-03T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-03T09:00:00Z",
+  "input_rows": 2,
+  "row_classification_counts": {
+    "selected": 2,
+    "superseded": 0,
+    "replay": 0,
+    "error": 0
+  },
+  "selected_ids": [
+    "C05",
+    "C06"
+  ],
+  "selected_id_count": 2,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "zero_match_event_ids": [
+    "C06"
+  ],
+  "zero_match_count": 1,
+  "multiple_match_event_ids": [],
+  "multiple_match_count": 0,
+  "invalid_reference_problems": [],
+  "row_accounting_equation": "2 = 2 + 0 + 0 + 0",
+  "row_accounting_pass": true,
+  "release_status": "HOLD",
+  "hold_reasons": [
+    "zero_rate_matches"
+  ]
+}

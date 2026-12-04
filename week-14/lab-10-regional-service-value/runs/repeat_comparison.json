@@ -1,0 +1,16 @@
+{
+  "fact_tables_byte_identical": true,
+  "regional_reports_byte_identical": true,
+  "first_summary_selected_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "repeat_summary_selected_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ]
+}

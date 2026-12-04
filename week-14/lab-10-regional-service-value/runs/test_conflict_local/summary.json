@@ -1,0 +1,37 @@
+{
+  "batch_id": "SERVICE-20261202",
+  "manifest": "tests\\conflict\\manifest.json",
+  "events": "tests\\conflict\\events_conflict.csv",
+  "rates": "data\\rates_approved.csv",
+  "cutoff_utc": "2026-12-02T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-02T09:30:00Z",
+  "input_rows": 6,
+  "row_classification_counts": {
+    "selected": 3,
+    "superseded": 1,
+    "replay": 0,
+    "error": 2
+  },
+  "selected_ids": [
+    "C01",
+    "C03",
+    "C04"
+  ],
+  "selected_id_count": 3,
+  "missing_ids": [
+    "C02"
+  ],
+  "unexpected_ids": [],
+  "zero_match_event_ids": [],
+  "zero_match_count": 0,
+  "multiple_match_event_ids": [],
+  "multiple_match_count": 0,
+  "invalid_reference_problems": [],
+  "row_accounting_equation": "6 = 3 + 1 + 0 + 2",
+  "row_accounting_pass": true,
+  "release_status": "HOLD",
+  "hold_reasons": [
+    "source_row_errors_or_revision_conflicts",
+    "missing_expected_event_ids"
+  ]
+}

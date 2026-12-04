@@ -1,0 +1,5 @@
+event_id,revision,work_order,depot_id,service_id,event_date,region,units,unit_cents,amount_cents
+C01,1,W01,D1,P1,2026-12-02,East,4,250,1000
+C02,1,W01,D2,P2,2026-12-02,West,2,350,700
+C03,2,W02,D3,P3,2026-12-02,North,3,500,1500
+C04,1,W01,D3,P3,2026-12-02,North,1,500,500

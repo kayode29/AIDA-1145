@@ -1,0 +1,9 @@
+{
+  "fact_count_equals_selected_ids": true,
+  "report_cents_equals_fact_cents": true,
+  "fact_count": 4,
+  "selected_id_count": 4,
+  "facts_total_cents": 3700,
+  "regional_report_total_cents": 3700,
+  "global_distinct_work_orders": 2
+}

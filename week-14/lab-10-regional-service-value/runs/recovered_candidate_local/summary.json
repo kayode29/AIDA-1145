@@ -1,0 +1,41 @@
+{
+  "batch_id": "SERVICE-20261202",
+  "manifest": "data\\manifest_recovered.json",
+  "events": "data\\events_recovered.csv",
+  "rates": "data\\rates_candidate.csv",
+  "cutoff_utc": "2026-12-02T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-02T09:30:00Z",
+  "input_rows": 6,
+  "row_classification_counts": {
+    "selected": 4,
+    "superseded": 1,
+    "replay": 1,
+    "error": 0
+  },
+  "selected_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "selected_id_count": 4,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "zero_match_event_ids": [
+    "C03",
+    "C04"
+  ],
+  "zero_match_count": 2,
+  "multiple_match_event_ids": [
+    "C02"
+  ],
+  "multiple_match_count": 1,
+  "invalid_reference_problems": [],
+  "row_accounting_equation": "6 = 4 + 1 + 1 + 0",
+  "row_accounting_pass": true,
+  "release_status": "HOLD",
+  "hold_reasons": [
+    "zero_rate_matches",
+    "multiple_rate_matches"
+  ]
+}

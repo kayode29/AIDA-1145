@@ -1,0 +1,9 @@
+{
+  "batch_id": "BOUNDARY-TEST",
+  "cutoff_utc": "2026-12-03T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-03T09:00:00Z",
+  "expected_ids": [
+    "C05",
+    "C06"
+  ]
+}

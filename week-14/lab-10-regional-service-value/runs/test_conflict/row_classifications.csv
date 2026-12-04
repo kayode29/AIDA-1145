@@ -1,0 +1,7 @@
+row_number,event_id,revision,work_order,depot_id,service_id,units,event_time_utc,arrived_at_utc,classification,reason
+3,C02,1,W01,D2,P2,2,2026-12-02T08:10:00Z,2026-12-02T08:12:00Z,error,same_event_revision_conflict
+5,C02,1,W01,D2,P2,9,2026-12-02T08:10:00Z,2026-12-02T08:12:00Z,error,same_event_revision_conflict
+2,C01,1,W01,D1,P1,4,2026-12-02T08:00:00Z,2026-12-02T08:02:00Z,selected,highest_valid_revision
+6,C03,2,W02,D3,P3,3,2026-12-02T08:40:00Z,2026-12-02T09:05:00Z,selected,highest_valid_revision
+7,C04,1,W01,D3,P3,1,2026-12-02T08:50:00Z,2026-12-02T09:10:00Z,selected,highest_valid_revision
+4,C03,1,W02,D3,P3,2,2026-12-02T08:20:00Z,2026-12-02T08:22:00Z,superseded,lower_revision

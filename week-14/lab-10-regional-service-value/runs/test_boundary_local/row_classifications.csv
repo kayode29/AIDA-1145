@@ -1,0 +1,3 @@
+row_number,event_id,revision,work_order,depot_id,service_id,units,event_time_utc,arrived_at_utc,classification,reason
+2,C05,1,W03,D4,P4,1,2026-12-02T08:00:00Z,2026-12-02T08:01:00Z,selected,highest_valid_revision
+3,C06,1,W04,D4,P4,1,2026-12-03T08:00:00Z,2026-12-03T08:01:00Z,selected,highest_valid_revision

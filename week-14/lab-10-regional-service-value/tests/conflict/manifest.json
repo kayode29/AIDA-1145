@@ -1,0 +1,11 @@
+{
+  "batch_id": "SERVICE-20261202",
+  "cutoff_utc": "2026-12-02T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-02T09:30:00Z",
+  "expected_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ]
+}

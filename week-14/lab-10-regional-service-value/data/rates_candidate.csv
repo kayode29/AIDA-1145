@@ -1,0 +1,5 @@
+depot_id,service_id,region,unit_cents,valid_from,valid_to
+D1,P1,East,250,2026-12-01,2027-01-01
+D2,P2,East,325,2026-12-01,2026-12-10
+D2,P2,West,350,2026-12-01,2027-01-01
+D3,P3,North,500,2026-12-03,2027-01-01

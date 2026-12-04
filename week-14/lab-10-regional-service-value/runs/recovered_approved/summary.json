@@ -1,0 +1,33 @@
+{
+  "batch_id": "SERVICE-20261202",
+  "manifest": "/mnt/data/lab10_regional_service_value_pack/data/manifest_recovered.json",
+  "events": "/mnt/data/lab10_regional_service_value_pack/data/events_recovered.csv",
+  "rates": "/mnt/data/lab10_regional_service_value_pack/data/rates_approved.csv",
+  "cutoff_utc": "2026-12-02T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-02T09:30:00Z",
+  "input_rows": 6,
+  "row_classification_counts": {
+    "selected": 4,
+    "superseded": 1,
+    "replay": 1,
+    "error": 0
+  },
+  "selected_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "selected_id_count": 4,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "zero_match_event_ids": [],
+  "zero_match_count": 0,
+  "multiple_match_event_ids": [],
+  "multiple_match_count": 0,
+  "invalid_reference_problems": [],
+  "row_accounting_equation": "6 = 4 + 1 + 1 + 0",
+  "row_accounting_pass": true,
+  "release_status": "PASS",
+  "hold_reasons": []
+}

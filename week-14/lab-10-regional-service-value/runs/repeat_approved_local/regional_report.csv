@@ -1,0 +1,4 @@
+region,fact_count,units,total_cents,distinct_work_orders
+East,1,4,1000,1
+North,2,4,2000,2
+West,1,2,700,1

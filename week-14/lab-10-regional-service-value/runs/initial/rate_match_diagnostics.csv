@@ -1,0 +1,4 @@
+event_id,revision,depot_id,service_id,event_date,match_count,matched_regions,matched_unit_cents,status
+C01,1,D1,P1,2026-12-02,1,East,250,unique
+C02,1,D2,P2,2026-12-02,2,East;West,325;350,ambiguous
+C03,1,D3,P3,2026-12-02,0,,,missing
