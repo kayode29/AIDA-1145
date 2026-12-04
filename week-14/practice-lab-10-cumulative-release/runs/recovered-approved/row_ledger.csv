@@ -1,0 +1,7 @@
+source_line,event_id,revision,classification,reason
+2,A01,1,selected,
+3,A02,1,selected,
+4,A03,1,superseded,
+5,A02,1,replay,identical event version
+6,A03,2,selected,
+7,A04,1,selected,

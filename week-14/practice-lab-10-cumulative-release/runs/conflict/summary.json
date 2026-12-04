@@ -1,0 +1,30 @@
+{
+  "status": "HOLD",
+  "inputs": {
+    "manifest": "data\\manifest_recovered.json",
+    "source": "data\\recovered_conflict.csv",
+    "reference": "data\\site_approved.csv"
+  },
+  "failures": [
+    "event ID set mismatch",
+    "invalid or conflicting rows"
+  ],
+  "sha256": {
+    "manifest": "cbf89660455f55fc601c7bb067558ab0c4122a9f50dacf1fb95863048b83152b",
+    "source": "47b786e5f1655420d3d8db0e055c2b67b8ba489c85fae98bdf8df9e62267379d",
+    "reference": "0b8918b5e4c433baf7fcb2b34d2289296b2c1b5b3de7c14e358ae28941cfcf75"
+  },
+  "batch_id": "STORE-20261202",
+  "input_rows": 6,
+  "selected_events": 3,
+  "superseded_rows": 1,
+  "replay_rows": 0,
+  "error_rows": 2,
+  "missing_ids": [
+    "A02"
+  ],
+  "unexpected_ids": [],
+  "ambiguous_matches": 0,
+  "missing_matches": 0,
+  "selected_cents": 1800
+}

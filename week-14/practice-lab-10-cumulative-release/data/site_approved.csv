@@ -1,0 +1,4 @@
+site_id,region,valid_from,valid_to
+S1,East,2026-12-01,2027-01-01
+S2,West,2026-12-01,2027-01-01
+S3,North,2026-12-01,2027-01-01

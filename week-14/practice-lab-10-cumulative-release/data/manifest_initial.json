@@ -1,0 +1,11 @@
+{
+  "batch_id": "STORE-20261202",
+  "cutoff_utc": "2026-12-02T09:00:00Z",
+  "snapshot_as_of_utc": "2026-12-02T09:00:00Z",
+  "expected_ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04"
+  ]
+}

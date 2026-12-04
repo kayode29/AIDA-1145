@@ -1,0 +1,30 @@
+{
+  "status": "HOLD",
+  "inputs": {
+    "manifest": "data\\manifest_initial.json",
+    "source": "data\\initial.csv",
+    "reference": "data\\site_candidate.csv"
+  },
+  "failures": [
+    "event ID set mismatch",
+    "reference match must be exactly one per selected event"
+  ],
+  "sha256": {
+    "manifest": "c02f225e3a83bc6842a383f9d30dc6db51700c702a8730850095699bde51c474",
+    "source": "5d2052958df4693f3a8d80df1e10e93798c1900ac57752965ebbdfe906846cff",
+    "reference": "685d5ae43a2fd82f0c254c3c5790bfa0fcb41b9ddb97fa6789fe4688310118da"
+  },
+  "batch_id": "STORE-20261202",
+  "input_rows": 4,
+  "selected_events": 3,
+  "superseded_rows": 0,
+  "replay_rows": 1,
+  "error_rows": 0,
+  "missing_ids": [
+    "A04"
+  ],
+  "unexpected_ids": [],
+  "ambiguous_matches": 1,
+  "missing_matches": 1,
+  "selected_cents": 1600
+}

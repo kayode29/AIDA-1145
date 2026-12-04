@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "manifest": "data\\manifest_recovered.json",
+    "source": "data\\recovered.csv",
+    "reference": "data\\site_approved.csv"
+  },
+  "failures": [],
+  "sha256": {
+    "manifest": "706a5b753471ec94957e6bcbd14d8aa4e5c7946d9fcf8ae28034cb740ecf5812",
+    "source": "dc5e828e2551504bb0ff05c6a5a5f7e6ac9aa7b75738c85276cfc7a57e3c6662",
+    "reference": "237e711dbe2ef79747fd5b67e3e9d6a9859e275c2743075e9a8c908fc447e5a1"
+  },
+  "batch_id": "STORE-20261202",
+  "input_rows": 6,
+  "selected_events": 4,
+  "superseded_rows": 1,
+  "replay_rows": 1,
+  "error_rows": 0,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "ambiguous_matches": 0,
+  "missing_matches": 0,
+  "selected_cents": 2400,
+  "report_cents": 2400
+}
